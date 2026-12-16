@@ -1,0 +1,12 @@
+{
+  "name": "wedding-edit",
+  "displayName": "CapCut Wedding Edit",
+  "version": "1.0.0",
+  "description": "End-to-end wedding video editing workflow for CapCut Desktop: check machine setup and learn house style, cull raw footage into stringouts, sync and cut multi-camera ceremonies and speeches, and assemble full-day documentary edits.",
+  "repository": "https://github.com/nguyenquanghuy1791-design/wedding-edit-plugin",
+  "suggestedPrompts": [
+    "Check my CapCut wedding edit setup and learn my editing style from a past wedding",
+    "Cull raw wedding footage into Morning, Reception, and Evening CapCut stringout drafts",
+    "Sync multi-camera ceremony or speeches footage and build a CapCut multicam draft"
+  ]
+}

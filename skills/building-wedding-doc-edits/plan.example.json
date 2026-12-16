@@ -1,0 +1,25 @@
+{
+  "name": "Couple Doc Edit - AI v1",
+  "sources_dir": "/path/to/AI cull plan.json",
+  "out_drafts_dir": "/path/to/CapCut Drafts",
+  "capture_times": "/path/to/scratch/capture_times.json",
+  "clock_offsets": {"CAM_A": 0, "CAM_B": 403},
+  "fps": 25,
+  "aspect": "16:9",
+  "section_gap_seconds": 1.0,
+  "out_sections": "/path/to/scratch/sections.json",
+  "order": [
+    {"label": "Morning - Aerial Open", "source": "Morning", "section": 0, "order": "as_is", "colour": "Violet"},
+    {"label": "Morning - Venue", "source": "Morning", "section": 1, "colour": "Cerulean"},
+    {"label": "Morning - Bride & Groom Prep", "source": "Morning", "interleave": [2, 3], "min_run": 3, "colour": "Purple"},
+    {"label": "Morning - Guests Arrive", "source": "Morning", "section": 4, "colour": "Teal"},
+    {"label": "Reception - Confetti & Guests", "source": "Reception", "section": 1, "colour": "Green"},
+    {"label": "Reception - Group Photos", "source": "Reception", "section": 2, "colour": "Mango"},
+    {"label": "Reception - Portraits", "source": "Reception", "section": 3, "colour": "Rose"},
+    {"label": "Evening - First Dance", "source": "Evening", "stacked": {
+      "base": [1, 1], "cut_in": [2, 1],
+      "cut_in_ranges": [[15.0, 24.0], [30.0, 40.0], [52.0, 62.0]]
+    }, "colour": "Magenta"},
+    {"label": "Evening - Dancing", "source": "Evening", "section": 2, "colour": "Yellow"}
+  ]
+}
